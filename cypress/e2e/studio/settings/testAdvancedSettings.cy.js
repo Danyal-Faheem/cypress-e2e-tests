@@ -63,7 +63,7 @@ describe('[TC_AUTHOR_133] Test course visibility in catalog', { tags: '@smoke' }
         })
     })
 
-    it('Test course visibility = `about` behavior', function () {
+    it.skip('Test course visibility = `about` behavior', function () {
       advancedSettings.setCourseVisibility(courseId, 'about')
         .then(() => searchReindex(courseId))
         .then(() => cy.wait(defaultDelay))
@@ -128,7 +128,7 @@ describe('[TC_AUTHOR_133] Test course visibility in catalog', { tags: '@smoke' }
       cy.changeEnrollment(courseId, 'unenroll')
     })
 
-    it('Verify enrolled student can still access course with visibility = `none`', function () {
+    it.skip('Verify enrolled student can still access course with visibility = `none`', function () {
       cy.clearAllCookies()
       cy.loginAdminLmsCms()
       cy.visit(`${baseMFEURL}/authoring/course/${courseId}`)

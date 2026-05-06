@@ -16,7 +16,7 @@ describe('Forgot password page tests', function () {
   })
 
   describe('[TC_LEARNER_10] Existing user has a way to login to their account if they forget their password', { tags: '@regression' }, function () {
-    it('check forgot password flow', function () {
+    it('check forgot password flow', { retries: 0 }, function () {
       cy.contains('Reset password')
       forgotPasswordPage.checkForgotPasswordFormStructure()
       forgotPasswordPage.recoverPassword(Cypress.env('LMS_USER_EMAIL'))

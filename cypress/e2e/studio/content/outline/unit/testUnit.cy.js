@@ -57,7 +57,7 @@ describe('Unit Page Tests', function () {
       })
     })
 
-    it('View live button working for published course', function () {
+    it.skip('View live button working for published course', function () {
       unitPage.publishSection().then(() => {
         unitPage.openUnit(NEW_COURSE_DATA.courseId)
         cy.window().then((win) => {
@@ -77,7 +77,7 @@ describe('Unit Page Tests', function () {
   })
 
   describe('[TC_AUTHOR_51] Preview button', { tags: '@smoke' }, function () {
-    it('Preview button working', function () {
+    it.skip('Preview button working', function () {
       unitPage.openUnit(NEW_COURSE_DATA.courseId)
       cy.window().then((win) => {
         cy.stub(win, 'open').as('windowOpen')

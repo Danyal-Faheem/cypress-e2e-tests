@@ -112,7 +112,7 @@ class DashboardPage {
   }
 
   goToDashboardPage() {
-    cy.get(this.logoIcon).click()
+    cy.get(this.logoIcon).first().click()
     cy.url().should('include', '/learner-dashboard')
   }
 
@@ -132,7 +132,7 @@ class DashboardPage {
       .and('have.attr', 'href')
       .and('include', '/courses')
 
-    cy.get(this.headerLink).contains('Discover New').click()
+    cy.get(this.headerLink).contains('Discover New').first().click()
     cy.url().should('include', '/courses')
   }
 

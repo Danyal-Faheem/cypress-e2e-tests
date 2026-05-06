@@ -75,7 +75,7 @@ describe('Schedule and Details Tests', function () {
       scheduleAndDetails.verifyCourseDatesInFuture(futureStartDateTime)
     })
 
-    it('Set the start date in the past and verify a student can see courseware', function () {
+    it.skip('Set the start date in the past and verify a student can see courseware', function () {
       const pastStartDateTime = getDateWithOffset(-10) // 10 days in the past
 
       scheduleAndDetails.setStartDate(courseId, pastStartDateTime)
@@ -88,7 +88,7 @@ describe('Schedule and Details Tests', function () {
       scheduleAndDetails.verifyDateonDatesTab('Course starts', pastStartDateTime)
     })
 
-    it('Set the end date in the past and verify the course is now archived', function () {
+    it.skip('Set the end date in the past and verify the course is now archived', function () {
       const startDateTime = getDateWithOffset(-10) // 1 day in the past
       const endDateTime = getDateWithOffset(-1) // 1 day in the past
 

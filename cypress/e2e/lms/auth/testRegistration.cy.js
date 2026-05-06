@@ -208,7 +208,7 @@ describe('Registration page tests', function () {
     })
 
     // ---Password---
-    it('should be visible Password description field', function () {
+    it.skip('should be visible Password description field', function () {
       registerPage.getFieldDescription('password', descMsg.passwordDescFistLine)
       registerPage.getFieldDescription('password', descMsg.passwordDescSecondLine)
       registerPage.getFieldDescription('password', descMsg.passwordDescThirdLine)

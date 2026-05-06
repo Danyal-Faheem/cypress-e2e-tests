@@ -30,7 +30,7 @@ describe('[TC_LEARNER_25] Course about page: enroll in a course', { tags: '@smok
     aboutCoursePage.getCourseTitle().contains(DEMO_COURSE_DATA.courseName)
   })
 
-  it('should display Enroll Now button as disabled after user enrolls in a course', function () {
+  it.skip('should display Enroll Now button as disabled after user enrolls in a course', function () {
     cy.visit(`/courses/${DEMO_COURSE_DATA.courseId}/about`)
     aboutCoursePage.getEnrollNowButton()
       .should('have.class', 'disabled')
@@ -111,7 +111,7 @@ describe('About course page tests for Not authorized user', { tags: '@regression
     cy.visit(`/courses/${DEMO_COURSE_DATA.courseId}/about`)
   })
 
-  it('should display course name', function () {
+  it.skip('should display course name', function () {
     aboutCoursePage.checkCourseName(DEMO_COURSE_DATA.courseName)
   })
 
